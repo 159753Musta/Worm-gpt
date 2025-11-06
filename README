@@ -1,0 +1,31 @@
+💰 Planes de acceso
+
+$50 / 3 meses
+Acceso temporal al bot con todas las funciones activas por 3 meses. Ideal para probar y evaluar el bot.
+
+$100 / acceso de por vida
+Acceso completo y permanente al bot. Sin restricciones de tiempo ni funcionalidades limitadas.
+
+La verificación de pagos se puede realizar mediante Crypto. Una vez confirmado el pago, el usuario recibirá instrucciones para conectarse a WormGpt y acceder al servidor.
+
+🛡️ Seguridad
+
+La comunicación entre el bot y tu servidor es segura.
+
+Compatible con múltiples usuarios sin comprometer la estabilidad.
+
+Se recomienda usar variables de entorno para proteger credenciales.
+
+📈 Escalabilidad
+
+Soporta múltiples usuarios simultáneos.
+
+Preparado para integrarse con colas de mensajes si se requiere un gran volumen de usuarios.
+
+Se puede desplegar en servicios de hosting escalables (Render, Railway, Heroku, VPS).
+
+📞 Soporte y contacto
+
+Si tienes dudas, problemas de instalación , puedes contactar al desarrollador:
+
+Telegram: @NatalyD89
